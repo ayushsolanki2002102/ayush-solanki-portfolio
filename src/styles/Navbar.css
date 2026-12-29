@@ -1,0 +1,82 @@
+
+.navbar {
+  width: 100%;
+  padding: 24px 8%;
+  background-color: #0a0a0a;
+  border-bottom: 1px solid #222222;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+
+.navbar-logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: -1px;
+}
+
+.navbar-logo span {
+  color: #b7ff5a;
+}
+
+/* Navigation links */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar-links a {
+  color: #999999;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #b7ff5a;
+}
+
+/* Contact button */
+
+.navbar-contact {
+  color: #0a0a0a;
+  background-color: #b7ff5a;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.navbar-contact:hover {
+  background-color: #a4ed48;
+}
+
+.navbar-contact span {
+  margin-left: 5px;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px 5%;
+  }
+
+  .navbar-links {
+    display: none;
+  }
+}
