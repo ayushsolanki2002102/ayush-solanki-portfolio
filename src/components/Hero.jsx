@@ -4,7 +4,7 @@ import "./../styles/Hero.css";
 
 function Hero() {
   return (
-    <section className="hero" id="about">
+    <section className="hero" id="home">
 
       <div className="hero-container">
 

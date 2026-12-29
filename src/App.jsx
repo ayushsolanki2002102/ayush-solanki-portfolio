@@ -2,12 +2,35 @@ import React from "react";
 
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Footer from "./components/Footer";
+
+import About from "./sections/About";
+import Experience from "./sections/Experience";
+import Skills from "./sections/Skills";
+import Projects from "./sections/Projects";
+import Education from "./sections/Education";
+import Contact from "./sections/Contact";
+
+import "./styles/Sections.css";
+import "./styles/Projects.css";
+import "./styles/Footer.css";
 
 function App() {
   return (
     <>
-      <Navbar />
-      <Hero />
+       <Navbar />
+
+      <main>
+        <Hero />
+        <About />
+        <Experience />
+        <Skills />
+        <Projects />
+        <Education />
+        <Contact />
+      </main>
+
+      <Footer />
     </>
   );
 }
