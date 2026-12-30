@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
@@ -16,9 +16,26 @@ import "./styles/Projects.css";
 import "./styles/Footer.css";
 
 function App() {
+  // Get previously selected theme
+  const [theme, setTheme] = useState(() => {
+    return localStorage.getItem("portfolio-theme") || "dark";
+  });
+
+  // Apply theme whenever it changes
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+
+    localStorage.setItem("portfolio-theme", theme);
+  }, [theme]);
+
+  // Toggle between dark and light
+  const toggleTheme = () => {
+    setTheme((currentTheme) => (currentTheme === "dark" ? "light" : "dark"));
+  };
+
   return (
     <>
-       <Navbar />
+     <Navbar theme={theme} toggleTheme={toggleTheme} />
 
       <main>
         <Hero />

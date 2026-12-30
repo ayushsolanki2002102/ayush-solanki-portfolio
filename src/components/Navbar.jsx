@@ -1,29 +1,36 @@
 import React from "react";
 import "./../styles/Navbar.css";
 
-function Navbar() {
+function Navbar({ theme, toggleTheme }) {
   return (
     <nav className="navbar">
       <div className="navbar-container">
-
-        {/* Portfolio Logo */}
-        <a href="#" className="navbar-logo">
+        <a href="#home" className="navbar-logo">
           ayush<span>.</span>
         </a>
 
-        {/* Navigation Links */}
         <div className="navbar-links">
+          <a href="#home">Home</a>
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
         </div>
 
-        {/* Contact Button */}
-        <a href="#contact" className="navbar-contact">
-          Let's Talk <span>↗</span>
-        </a>
+        <div className="navbar-actions">
+          {/* Theme Toggle */}
+          <button
+            className="theme-toggle"
+            onClick={toggleTheme}
+            aria-label="Toggle theme"
+          >
+            {theme === "dark" ? "☀️" : "🌙"}
+          </button>
 
+          <a href="#contact" className="navbar-contact">
+            Let's Talk <span>↗</span>
+          </a>
+        </div>
       </div>
     </nav>
   );

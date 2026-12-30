@@ -16,7 +16,7 @@ function Education() {
 
         <div className="education-card">
 
-          <div>
+          <div className="education-headings">
             <span className="education-date">
               2021 — 2025
             </span>

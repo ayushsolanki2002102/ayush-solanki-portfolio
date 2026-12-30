@@ -17,7 +17,7 @@ function Experience() {
         <div className="experience-card">
 
           <div className="experience-top">
-            <div>
+            <div className="experience-headings">
               <h3>Software Engineer</h3>
               <h4>GeekyAnts Pvt. Ltd.</h4>
               <p>Bangalore, India · On-site</p>

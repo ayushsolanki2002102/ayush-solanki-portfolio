@@ -1,6 +1,50 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
+/* DARK THEME - DEFAULT */
+
+:root {
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #101010;
+  --bg-tertiary: #191919;
+
+  --text-primary: #ffffff;
+  --text-secondary: #999999;
+  --text-muted: #777777;
+
+  --accent: #b7ff5a;
+  --accent-hover: #a4ed48;
+
+  --border-color: #292929;
+  --border-hover: #b7ff5a;
+
+  --button-text: #0a0a0a;
+
+  --transition: 0.3s ease;
+}
+
+/* LIGHT THEME */
+
+[data-theme="light"] {
+  --bg-primary: #f8f9fa;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #eeeeee;
+
+  --text-primary: #171717;
+  --text-secondary: #555555;
+  --text-muted: #777777;
+
+  --accent: #4d8b00;
+  --accent-hover: #3d7000;
+
+  --border-color: #dddddd;
+  --border-hover: #4d8b00;
+
+  --button-text: #ffffff;
+}
+
+/* GLOBAL RESET */
+
 * {
   margin: 0;
   padding: 0;
@@ -12,9 +56,13 @@ html {
 }
 
 body {
-  background-color: #0a0a0a;
-  color: #ffffff;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
   font-family: 'Inter', sans-serif;
+
+  transition:
+    background-color var(--transition),
+    color var(--transition);
 }
 
 a {
@@ -22,6 +70,24 @@ a {
 }
 
 ::selection {
-  background-color: #b7ff5a;
-  color: #0a0a0a;
+  background-color: var(--accent);
+  color: var(--button-text);
+}
+
+/* Smooth theme transitions */
+
+body,
+.navbar,
+.hero,
+.section,
+.footer,
+.experience-card,
+.skill-card,
+.project-card,
+.education-card,
+.theme-toggle {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
 }
