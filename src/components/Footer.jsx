@@ -7,7 +7,7 @@ function Footer() {
       <div className="footer-container">
 
         <a href="#home" className="footer-logo">
-          ayush<span>.</span>
+          Ayush<span>Solanki</span>
         </a>
 
         <p>

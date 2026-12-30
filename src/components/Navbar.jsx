@@ -6,7 +6,7 @@ function Navbar({ theme, toggleTheme }) {
     <nav className="navbar">
       <div className="navbar-container">
         <a href="#home" className="navbar-logo">
-          ayush<span>.</span>
+          Ayush<span>Solanki</span>
         </a>
 
         <div className="navbar-links">
