@@ -14,6 +14,7 @@ import Contact from "./sections/Contact";
 import "./styles/Sections.css";
 import "./styles/Projects.css";
 import "./styles/Footer.css";
+import "./styles/Animations.css";
 
 function App() {
   // Get previously selected theme

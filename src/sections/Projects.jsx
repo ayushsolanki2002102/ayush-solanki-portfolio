@@ -1,6 +1,7 @@
 
 import React from "react";
 import ProjectCard from "../components/ProjectCard";
+import Reveal from "../components/Reveal";
 
 const projects = [
   {
@@ -58,32 +59,39 @@ function Projects() {
     <section className="section" id="projects">
       <div className="section-container">
 
-        <div className="section-label">
-          <span>04 / SELECTED WORK</span>
-        </div>
+        <Reveal>
+          <div className="section-label">
+            <span>04 / SELECTED WORK</span>
+          </div>
+        </Reveal>
 
-        <h2 className="section-title">
-          Projects I've <span>worked on.</span>
-        </h2>
+        <Reveal delay={100}>
+          <h2 className="section-title">
+            Projects I've <span>worked on.</span>
+          </h2>
+        </Reveal>
 
-        <p className="section-intro">
-          A look at some of the products and features
-          I've contributed to during my development journey.
-        </p>
+        <Reveal delay={200}>
+          <p className="section-intro">
+            A look at some of the products and features
+            I've contributed to during my development journey.
+          </p>
+        </Reveal>
 
         <div className="projects-grid">
-          {projects.map((project) => (
-            <ProjectCard
-              key={project.number}
-              {...project}
-            />
+          {projects.map((project, index) => (
+            <Reveal delay={index * 180} key={project.number}>
+              <ProjectCard {...project} />
+            </Reveal>
           ))}
         </div>
 
-        <p className="project-note">
-          Some project details are intentionally kept high-level
-          due to professional confidentiality.
-        </p>
+        <Reveal delay={400}>
+          <p className="project-note">
+            Some project details are intentionally kept high-level
+            due to professional confidentiality.
+          </p>
+        </Reveal>
 
       </div>
     </section>

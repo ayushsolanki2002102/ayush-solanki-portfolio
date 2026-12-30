@@ -1,4 +1,6 @@
+
 import React from "react";
+import Reveal from "../components/Reveal";
 
 const skillGroups = [
   {
@@ -66,39 +68,47 @@ function Skills() {
     <section className="section" id="skills">
       <div className="section-container">
 
-        <div className="section-label">
-          <span>03 / SKILLS</span>
-        </div>
+        <Reveal>
+          <div className="section-label">
+            <span>03 / SKILLS</span>
+          </div>
+        </Reveal>
 
-        <h2 className="section-title">
-          My technical <span>toolkit.</span>
-        </h2>
+        <Reveal delay={100}>
+          <h2 className="section-title">
+            My technical <span>toolkit.</span>
+          </h2>
+        </Reveal>
 
-        <p className="section-intro">
-          Technologies and tools I use to build,
-          maintain and deliver digital products.
-        </p>
+        <Reveal delay={200}>
+          <p className="section-intro">
+            Technologies and tools I use to build,
+            maintain and deliver digital products.
+          </p>
+        </Reveal>
 
         <div className="skills-grid">
-          {skillGroups.map((group) => (
-            <div className="skill-card" key={group.title}>
+          {skillGroups.map((group, index) => (
+            <Reveal delay={index * 120} key={group.title}>
+              <div className="skill-card">
+                <h3>{group.title}</h3>
 
-              <h3>{group.title}</h3>
-
-              <div className="skill-tags">
-                {group.skills.map((skill) => (
-                  <span key={skill}>{skill}</span>
-                ))}
+                <div className="skill-tags">
+                  {group.skills.map((skill) => (
+                    <span key={skill}>{skill}</span>
+                  ))}
+                </div>
               </div>
-
-            </div>
+            </Reveal>
           ))}
         </div>
 
-        <div className="languages">
-          <span>Languages:</span>
-          English · Hindi
-        </div>
+        <Reveal delay={600}>
+          <div className="languages">
+            <span>Languages:</span>
+            English · Hindi
+          </div>
+        </Reveal>
 
       </div>
     </section>

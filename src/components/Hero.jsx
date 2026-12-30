@@ -5,17 +5,16 @@ import "./../styles/Hero.css";
 function Hero() {
   return (
     <section className="hero" id="home">
-
       <div className="hero-container">
 
         {/* Availability / Location */}
-        <div className="hero-status">
+        <div className="hero-status hero-animate hero-delay-1">
           <span className="status-dot"></span>
           SOFTWARE DEVELOPER · JODHPUR, INDIA
         </div>
 
         {/* Main Heading */}
-        <h1 className="hero-title">
+        <h1 className="hero-title hero-animate hero-delay-2">
           Building digital
           <br />
           experiences with
@@ -24,7 +23,7 @@ function Hero() {
         </h1>
 
         {/* Introduction */}
-        <p className="hero-description">
+        <p className="hero-description hero-animate hero-delay-3">
           Hey, I'm Ayush Solanki. A Software Developer
           with 2+ years of experience building production-grade
           mobile applications using React Native and TypeScript.
@@ -33,7 +32,7 @@ function Hero() {
         </p>
 
         {/* Action Buttons */}
-        <div className="hero-actions">
+        <div className="hero-actions hero-animate hero-delay-4">
 
           <a href="#projects" className="hero-primary-btn">
             Explore My Work <span>↗</span>
@@ -49,7 +48,7 @@ function Hero() {
         </div>
 
         {/* Technologies */}
-        <div className="hero-tech">
+        <div className="hero-tech hero-animate hero-delay-5">
           <span>React Native</span>
           <span>TypeScript</span>
           <span>React.js</span>
@@ -57,7 +56,6 @@ function Hero() {
         </div>
 
       </div>
-
     </section>
   );
 }
