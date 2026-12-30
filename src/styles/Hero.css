@@ -30,6 +30,7 @@
 .hero-status {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 10px;
 
   margin-bottom: 28px;
@@ -69,6 +70,7 @@
 
 .hero-description {
   max-width: 650px;
+  width: 100%;
 
   font-size: 18px;
   line-height: 1.8;
@@ -163,17 +165,17 @@
 }
 
 /* =================================
-   RESPONSIVE DESIGN
+   TABLET
 ================================= */
 
 @media (max-width: 768px) {
   .hero {
     min-height: 80vh;
-    padding: 90px 6% 70px;
+    padding: 85px 6% 70px;
   }
 
   .hero-title {
-    font-size: clamp(38px, 10vw, 56px);
+    font-size: clamp(38px, 8vw, 56px);
     letter-spacing: -1px;
   }
 
@@ -187,22 +189,33 @@
   }
 }
 
+/* =================================
+   MOBILE
+================================= */
+
 @media (max-width: 480px) {
   .hero {
     min-height: auto;
-    padding: 90px 5% 65px;
+    padding: 75px 5% 65px;
   }
 
   .hero-status {
-    font-size: 12px;
+    font-size: 11px;
+    line-height: 1.5;
     margin-bottom: 22px;
+    gap: 8px;
   }
 
+  /* Allow heading to wrap naturally on small screens */
   .hero-title {
-    font-size: clamp(36px, 11vw, 46px);
+    font-size: clamp(34px, 10.5vw, 46px);
     line-height: 1.15;
     letter-spacing: -1px;
     margin-bottom: 22px;
+  }
+
+  .hero-title-break {
+    display: none;
   }
 
   .hero-description {
@@ -211,6 +224,7 @@
     margin-bottom: 28px;
   }
 
+  /* Full-width buttons for easier tapping */
   .hero-actions {
     width: 100%;
     flex-direction: column;
@@ -233,5 +247,17 @@
   .hero-tech span {
     padding: 7px 11px;
     font-size: 12px;
+  }
+}
+
+/* EXTRA SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .hero-title {
+    font-size: 34px;
+  }
+
+  .hero-status {
+    font-size: 10px;
   }
 }

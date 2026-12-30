@@ -1,11 +1,17 @@
 
 import React from "react";
 
-function ProjectCard({ number, title, description, highlights, technologies }) {
+function ProjectCard({
+  number,
+  title,
+  description,
+  highlights = [],
+  technologies = []
+}) {
   return (
     <article className="project-card">
 
-      <div className="project-number">
+      <div className="project-number" aria-label={`Project ${number}`}>
         {number}
       </div>
 
@@ -15,17 +21,21 @@ function ProjectCard({ number, title, description, highlights, technologies }) {
         {description}
       </p>
 
-      <ul className="project-highlights">
-        {highlights.map((item) => (
-          <li key={item}>{item}</li>
-        ))}
-      </ul>
+      {highlights.length > 0 && (
+        <ul className="project-highlights">
+          {highlights.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      )}
 
-      <div className="project-tags">
-        {technologies.map((tech) => (
-          <span key={tech}>{tech}</span>
-        ))}
-      </div>
+      {technologies.length > 0 && (
+        <div className="project-tags" aria-label="Technologies used">
+          {technologies.map((tech) => (
+            <span key={tech}>{tech}</span>
+          ))}
+        </div>
+      )}
 
     </article>
   );

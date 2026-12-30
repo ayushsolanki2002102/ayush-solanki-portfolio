@@ -52,7 +52,7 @@ function About() {
           <div className="about-stats">
             <div className="stat-item">
               <h3>2+</h3>
-              <p>Years of Experience</p>
+               <p>Years of Professional Experience</p>
             </div>
 
             <div className="stat-item">

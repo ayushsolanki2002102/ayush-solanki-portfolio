@@ -4,7 +4,9 @@
 ================================= */
 
 .section {
+  width: 100%;
   padding: 100px 8%;
+  box-sizing: border-box;
   background-color: var(--bg-primary);
   color: var(--text-primary);
 }
@@ -28,6 +30,7 @@
   font-weight: 700;
   line-height: 1.2;
   margin-bottom: 16px;
+  overflow-wrap: break-word;
 }
 
 .section-title span,
@@ -37,10 +40,11 @@
 }
 
 .section-intro {
-    margin-bottom: 15px;
+  margin-bottom: 15px;
   max-width: 650px;
   line-height: 1.8;
   color: var(--text-secondary);
+  overflow-wrap: break-word;
 }
 
 /* =================================
@@ -48,13 +52,15 @@
 ================================= */
 
 .about-content {
+  width: 100%;
   max-width: 850px;
 }
 
 .about-content h2 {
-  font-size: 32px;
+  font-size: clamp(26px, 3vw, 32px);
   margin-bottom: 24px;
   line-height: 1.3;
+  overflow-wrap: break-word;
 }
 
 .about-content p {
@@ -62,19 +68,24 @@
   line-height: 1.9;
   margin-bottom: 18px;
   color: var(--text-secondary);
+  overflow-wrap: break-word;
 }
 
 .about-stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   margin-top: 45px;
   padding-top: 30px;
   border-top: 1px solid var(--border-color);
 }
 
+.stat-item {
+  min-width: 0;
+}
+
 .stat-item h3 {
-  font-size: 36px;
+  font-size: clamp(28px, 3vw, 36px);
   margin-bottom: 8px;
   color: var(--accent);
 }
@@ -82,6 +93,7 @@
 .stat-item p {
   color: var(--text-secondary);
   font-size: 14px;
+  line-height: 1.6;
 }
 
 /* =================================
@@ -89,6 +101,8 @@
 ================================= */
 
 .experience-card {
+  width: 100%;
+  box-sizing: border-box;
   padding: 32px;
   margin-bottom: 24px;
   border: 1px solid var(--border-color);
@@ -104,27 +118,41 @@
   margin-bottom: 22px;
 }
 
-.experience-headings{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+.experience-headings {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.experience-top h3 {
+  font-size: 24px;
+  line-height: 1.3;
+  overflow-wrap: break-word;
 }
 
 .experience-top h4 {
   font-size: 21px;
   color: var(--accent);
+  overflow-wrap: break-word;
 }
 
 .experience-top p,
 .experience-date {
   color: var(--text-secondary);
   font-size: 14px;
+  line-height: 1.6;
+}
+
+.experience-date {
+  flex-shrink: 0;
 }
 
 .experience-description {
   line-height: 1.8;
   margin-bottom: 20px;
   color: var(--text-secondary);
+  overflow-wrap: break-word;
 }
 
 .experience-list {
@@ -153,6 +181,8 @@
   background-color: var(--bg-tertiary);
   color: var(--text-secondary);
   font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 /* =================================
@@ -166,7 +196,9 @@
 }
 
 .skill-card {
+  min-width: 0;
   padding: 28px;
+  box-sizing: border-box;
   border: 1px solid var(--border-color);
   border-radius: 12px;
   background-color: var(--bg-secondary);
@@ -175,6 +207,7 @@
 .skill-card h3 {
   font-size: 19px;
   margin-bottom: 20px;
+  overflow-wrap: break-word;
 }
 
 .skill-tags {
@@ -204,29 +237,36 @@
 ================================= */
 
 .education-card {
+  width: 100%;
   padding: 30px;
+  box-sizing: border-box;
   border: 1px solid var(--border-color);
   border-radius: 12px;
   background-color: var(--bg-secondary);
 }
 
-.education-headings{
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
+.education-headings {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
 }
 
 .education-card h3 {
   font-size: 21px;
+  line-height: 1.4;
+  overflow-wrap: break-word;
 }
 
 .education-card h4 {
   color: var(--text-secondary);
+  overflow-wrap: break-word;
 }
 
 .education-card p {
   color: var(--text-muted);
   line-height: 1.7;
+  overflow-wrap: break-word;
 }
 
 .education-date {
@@ -246,8 +286,8 @@
   font-size: 24px;
 }
 
-.education-description{
-    margin-top: 15px;
+.education-description {
+  margin-top: 15px;
 }
 
 /* =================================
@@ -257,6 +297,8 @@
 .contact-title {
   font-size: clamp(32px, 4vw, 48px);
   margin-bottom: 20px;
+  line-height: 1.2;
+  overflow-wrap: break-word;
 }
 
 .contact-description {
@@ -264,14 +306,17 @@
   line-height: 1.8;
   color: var(--text-secondary);
   margin-bottom: 30px;
+  overflow-wrap: break-word;
 }
 
 .contact-email {
   display: inline-block;
+  max-width: 100%;
   margin-bottom: 28px;
   color: var(--accent);
   text-decoration: none;
-  font-size: 18px;
+  font-size: clamp(15px, 2vw, 18px);
+  overflow-wrap: anywhere;
 }
 
 .contact-links {
@@ -291,7 +336,7 @@
 }
 
 /* =================================
-   RESPONSIVE DESIGN
+   TABLET RESPONSIVENESS
 ================================= */
 
 @media (max-width: 768px) {
@@ -299,23 +344,147 @@
     padding: 75px 6%;
   }
 
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
   .about-stats {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 18px;
   }
 
   .skills-grid {
     grid-template-columns: 1fr;
   }
 
+  .experience-card {
+    padding: 26px;
+  }
+
   .experience-top {
     flex-direction: column;
-    gap: 10px;
+    gap: 12px;
+  }
+
+  .experience-date {
+    flex-shrink: 1;
+  }
+
+  .skill-card {
+    padding: 25px;
   }
 }
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
 
 @media (max-width: 480px) {
   .section {
     padding: 65px 5%;
+  }
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+  .section-title {
+    font-size: clamp(29px, 8vw, 36px);
+  }
+
+  .section-intro {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .about-content h2 {
+    font-size: 26px;
+  }
+
+  .about-content p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .about-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 14px;
+    margin-top: 32px;
+    padding-top: 24px;
+  }
+
+  .stat-item h3 {
+    font-size: 29px;
+  }
+
+  .stat-item p {
+    font-size: 13px;
+  }
+
+  .experience-card,
+  .skill-card,
+  .education-card {
+    padding: 22px;
+  }
+
+  .experience-top h3 {
+    font-size: 21px;
+  }
+
+  .experience-top h4 {
+    font-size: 18px;
+  }
+
+  .experience-description,
+  .experience-list {
+    font-size: 14px;
+  }
+
+  .experience-tags,
+  .skill-tags {
+    gap: 8px;
+  }
+
+  .experience-tags span,
+  .skill-tags span {
+    font-size: 11px;
+    padding: 7px 10px;
+  }
+
+  .skill-card h3 {
+    font-size: 18px;
+  }
+
+  .education-card h3 {
+    font-size: 19px;
+  }
+
+  .education-score {
+    padding: 13px 18px;
+  }
+
+  .contact-description {
+    font-size: 14px;
+  }
+
+  .contact-links {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+/* =================================
+   EXTRA SMALL MOBILE
+================================= */
+
+@media (max-width: 360px) {
+  .section {
+    padding: 55px 5%;
   }
 
   .about-stats {
@@ -325,11 +494,19 @@
   .experience-card,
   .skill-card,
   .education-card {
-    padding: 22px;
+    padding: 18px;
   }
 
-  .contact-links {
-    flex-direction: column;
-    gap: 16px;
+  .experience-top h3 {
+    font-size: 19px;
+  }
+
+  .experience-top h4 {
+    font-size: 17px;
+  }
+
+  .education-score {
+    max-width: 100%;
+    box-sizing: border-box;
   }
 }

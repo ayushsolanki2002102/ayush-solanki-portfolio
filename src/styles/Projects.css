@@ -8,12 +8,24 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
   margin-top: 40px;
+  width: 100%;
+}
+
+/* Reveal wrappers are direct grid children */
+.projects-grid > .reveal {
+  min-width: 0;
+  height: 100%;
 }
 
 /* PROJECT CARD */
 
 .project-card {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
   padding: 32px;
+  box-sizing: border-box;
+
   border: 1px solid var(--border-color);
   border-radius: 16px;
   background-color: var(--bg-secondary);
@@ -21,7 +33,9 @@
   display: flex;
   flex-direction: column;
 
-  transition: all 0.3s ease;
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease;
 }
 
 .project-card:hover {
@@ -45,6 +59,7 @@
   line-height: 1.4;
   margin-bottom: 16px;
   color: var(--text-primary);
+  overflow-wrap: anywhere;
 }
 
 /* PROJECT DESCRIPTION */
@@ -54,6 +69,7 @@
   font-size: 14px;
   line-height: 1.8;
   margin-bottom: 22px;
+  overflow-wrap: anywhere;
 }
 
 /* PROJECT HIGHLIGHTS */
@@ -68,6 +84,7 @@
   font-size: 14px;
   line-height: 1.7;
   margin-bottom: 10px;
+  overflow-wrap: anywhere;
 }
 
 /* PROJECT TAGS */
@@ -88,6 +105,7 @@
 
   color: var(--text-secondary);
   font-size: 12px;
+  overflow-wrap: anywhere;
 }
 
 /* PROJECT NOTE */
@@ -100,25 +118,97 @@
 }
 
 /* =================================
-   RESPONSIVE DESIGN
+   TABLET
 ================================= */
 
 @media (max-width: 900px) {
   .projects-grid {
     grid-template-columns: 1fr;
+    gap: 22px;
   }
 }
 
+/* =================================
+   MOBILE
+================================= */
+
 @media (max-width: 600px) {
+  .projects-grid {
+    gap: 18px;
+    margin-top: 30px;
+  }
+
   .project-card {
     padding: 24px;
   }
 
-  .project-card h3 {
-    font-size: 20px;
+  .project-number {
+    font-size: 13px;
+    margin-bottom: 16px;
   }
 
-  .projects-grid {
-    gap: 18px;
+  .project-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+
+  .project-description,
+  .project-highlights li {
+    font-size: 13px;
+  }
+
+  .project-highlights {
+    padding-left: 18px;
+    margin-bottom: 20px;
+  }
+
+  .project-tags {
+    gap: 8px;
+  }
+
+  .project-tags span {
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+
+  .project-note {
+    font-size: 12px;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 360px) {
+  .project-card {
+    padding: 19px;
+  }
+
+  .project-card h3 {
+    font-size: 18px;
+  }
+
+  .project-highlights {
+    padding-left: 16px;
+  }
+
+  .project-tags span {
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card {
+    transition: none;
+  }
+
+  .project-card:hover {
+    transform: none;
   }
 }

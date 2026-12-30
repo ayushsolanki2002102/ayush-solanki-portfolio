@@ -26,7 +26,7 @@ function Experience() {
                 <p>Bangalore, India · On-site</p>
               </div>
 
-              <span className="experience-date">2024 — 2026</span>
+              <span className="experience-date">May 2024 — June 2026</span>
             </div>
           </Reveal>
 
