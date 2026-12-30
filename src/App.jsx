@@ -10,6 +10,7 @@ import Skills from "./sections/Skills";
 import Projects from "./sections/Projects";
 import Education from "./sections/Education";
 import Contact from "./sections/Contact";
+import Journey from "./sections/Journey";
 
 import "./styles/Sections.css";
 import "./styles/Projects.css";
@@ -45,6 +46,7 @@ function App() {
         <Skills />
         <Projects />
         <Education />
+        <Journey />
         <Contact />
       </main>
 

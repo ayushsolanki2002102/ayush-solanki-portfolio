@@ -15,6 +15,7 @@ function Navbar({ theme, toggleTheme }) {
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
+          <a href="#journey">Journey</a>
         </div>
 
         <div className="navbar-actions">
